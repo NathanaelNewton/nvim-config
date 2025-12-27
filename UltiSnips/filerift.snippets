@@ -1,0 +1,490 @@
+snippet chunk
+String
+`!p snip.unshift(amount=4); snip.rv = snip.mkline(line="$")`
+$1
+`!p snip.unshift(amount=4); snip.rv = snip.mkline(line="$end")`
+Bytes @compile
+endsnippet
+
+snippet Template
+Template{
+	Object{
+		Identifier '$1'
+		$2
+	}
+	Scaling 1
+}
+endsnippet
+
+snippet Component
+Component{
+	ClassName '$1'
+	Identifier $2
+	$3
+}
+endsnippet
+
+
+snippet AnimationControllerBlendToAnimation
+AnimationController.BlendToAnimation(${1:obj}, ${2:animation})
+endsnippet
+
+snippet CameraRumble
+Camera.Rumble()
+endsnippet
+snippet CameraFocusAtShape
+Camera.FocusAtShape(${1:obj}, ${2:rect})
+endsnippet
+snippet CameraFocusAtPoint
+Camera.FocusAtPoint(${1:point}, ${2:rect})
+endsnippet
+snippet CameraJumpToFocus
+Camera.JumpToFocus()
+endsnippet
+snippet CameraResetFocus
+Camera.ResetFocus()
+endsnippet
+snippet CameraIsPointVisible
+Camera.IsPointVisible(${1:point})
+endsnippet
+snippet CameraFollowShape
+Camera.FollowShape(${1:obj}, ${2:rect})
+endsnippet
+
+snippet CharacterAddItem
+Character.AddItem(${1:itemname})
+endsnippet
+snippet CharacterRemoveItem
+Character.RemoveItem(${1:itemname})
+endsnippet
+snippet CharacterHasItem
+Character.HasItem(${1:itemname})
+endsnippet
+snippet CharacterAddSkill
+Character.AddSkill(${1:skillname})
+endsnippet
+snippet CharacterHasSkill
+Character.HasSkill(${1:skillname})
+endsnippet
+snippet CharacterSetNumCoins
+Character.SetNumCoins(${1:count})
+endsnippet
+snippet CharacterNumCoins
+Character.NumCoins()
+endsnippet
+snippet CharacterHasQuest
+Character.HasQuest(${1:questname})
+endsnippet
+snippet CharacterIsQuestInProgress
+Character.IsQuestInProgress(${1:questname})
+endsnippet
+snippet CharacterIsQuestCompleted
+Character.IsQuestCompleted(${1:questname})
+endsnippet
+snippet CharacterAddQuest
+Character.AddQuest(${1:questname})
+endsnippet
+snippet CharacterSetQuestCompleted
+Character.SetQuestCompleted(${1:questname})
+endsnippet
+snippet CharacterAddFlag
+Character.AddFlag(${1:flagname})
+endsnippet
+snippet CharacterHasFlag
+Character.HasFlag(${1:flagname})
+endsnippet
+snippet CharacterAddSceneFlag
+Character.AddSceneFlag(${1:sceneflagname})
+endsnippet
+snippet CharacterSetSceneFlag
+Character.SetSceneFlag(${1:sceneflagname})
+endsnippet
+snippet CharacterHasSceneFlag
+Character.HasSceneFlag(${1:sceneflagname})
+endsnippet
+snippet CharacterRegisterTreasure
+Character.RegisterTreasure(${1:obj})
+endsnippet
+snippet CharacterRegisterTreasureCollection
+Character.RegisterTreasureCollection(${1:obj})
+endsnippet
+snippet CharacterAddQuestText
+Character.AddQuestText(${1:questname}, ${2:text})
+endsnippet
+
+snippet CollectableItemItemName
+CollectableItem.ItemName(${1:obj})
+endsnippet
+snippet CollectableItemItemTitle
+CollectableItem.ItemTitle(${1:obj})
+endsnippet
+snippet CollectableItemRequiresPickup
+CollectableItem.RequiresPickup(${1:obj})
+endsnippet
+snippet CollectableItemIsItemCollected
+CollectableItem.IsItemCollected(${1:obj})
+endsnippet
+snippet CollectableItemSetItemIdentifier
+CollectableItem.SetItemIdentifier(${1:obj}, ${2:ident})
+endsnippet
+
+snippet CollisionShapeSetEnabled
+CollisionShape.SetEnabled(${1:obj}, ${2:enabled})
+endsnippet
+snippet CollisionShapeDisableAll
+CollisionShape.DisableAll(${1:obj})
+endsnippet
+snippet CollisionShapeIsEnabled
+CollisionShape.IsEnabled(${1:obj}, ${2:collision_shape_identifier})
+endsnippet
+
+snippet EntityIsOnGround
+Entity.IsOnGround(${1:obj})
+endsnippet
+snippet EntitySetFacingDirection
+Entity.SetFacingDirection(${1:obj}, ${2:direction})
+endsnippet
+snippet EntityGetFacingDirection
+Entity.GetFacingDirection(${1:obj})
+endsnippet
+snippet EntitySetPhysicsEnabled
+Entity.SetPhysicsEnabled(${1:obj}, ${2:enabled})
+endsnippet
+
+snippet EntityControllerTarget
+EntityController.Target(${1:obj})
+endsnippet
+snippet EntityControllerAcceleration
+EntityController.Acceleration(${1:obj})
+endsnippet
+snippet EntityControllerIsIdle
+EntityController.IsIdle(${1:obj})
+endsnippet
+snippet EntityControllerPerformAction
+EntityController.PerformAction(${1:obj}, ${2:action})
+endsnippet
+snippet EntityControllerIsActionCancelled
+EntityController.IsActionCancelled(${1:obj})
+endsnippet
+snippet EntityControllerSetFacingDirection
+EntityController.SetFacingDirection(${1:obj}, ${2:direction})
+endsnippet
+snippet EntityControllerSetAcceleration
+EntityController.SetAcceleration(${1:obj}, ${2:acceleration})
+endsnippet
+snippet EntityControllerSetMoveSpeed
+EntityController.SetMoveSpeed(${1:obj}, ${2:move_speed})
+endsnippet
+snippet EntityControllerSetMoveAnimation
+EntityController.SetMoveAnimation(${1:obj}, ${2:animation_identifier})
+endsnippet
+snippet EntityControllerSetMovementBehavior
+EntityController.SetMovementBehavior(${1:obj}, ${2:behaviour})
+endsnippet
+snippet EntityControllerStartSwing
+EntityController.StartSwing(${1:obj}, ${2:animation_identifier}, ${3:time})
+endsnippet
+
+snippet GameShowNotification
+Game.ShowNotification(${1:notification})
+endsnippet
+snippet GameFlash
+Game.Flash()
+endsnippet
+snippet GameFadeOut
+Game.FadeOut(${1:time})
+endsnippet
+snippet GameFadeIn
+Game.FadeIn(${1:time})
+endsnippet
+snippet GameSetCimematicMode
+Game.SetCimematicMode(${1:enabled}, ${2:animate})
+endsnippet
+snippet GameEnterPortal
+Game.EnterPortal(${1:scenename}, ${2:portalname})
+endsnippet
+snippet GameIncCounter
+Game.IncCounter(${1:counter})
+endsnippet
+snippet GameSetDefaultMusicName
+Game.SetDefaultMusicName(${1:musicname})
+endsnippet
+snippet GameTitleForItem
+Game.TitleForItem(${1:itemname})
+endsnippet
+
+snippet HealthCurrentHealth
+Health.CurrentHealth(${1:obj})
+endsnippet
+snippet HealthCurrentPercent
+Health.CurrentPercent(${1:obj})
+endsnippet
+snippet HealthSetImmunityTime
+Health.SetImmunityTime(${1:obj}, ${2:time})
+endsnippet
+
+snippet ProgramWait
+Program.Wait(${1:time})
+endsnippet
+snippet ProgramPrint
+Program.Print(${1:message})
+endsnippet
+snippet ProgramExecute
+Program.Execute(${1:obj}, ${2:program_identifier})
+endsnippet
+snippet ProgramSetKeepActive
+Program.SetKeepActive(${1:active})
+endsnippet
+
+snippet SceneAddObject
+Scene.AddObject(${1:obj})
+endsnippet
+snippet SceneCreateObject
+Scene.CreateObject(${1:template}, ${2:identifier})
+endsnippet
+snippet SceneFind
+Scene.Find(${1:identifier})
+endsnippet
+snippet SceneOverrideLights
+Scene.OverrideLights(${1:red}, ${2:green}, ${3:blue})
+endsnippet
+snippet SceneResetLights
+Scene.ResetLights()
+endsnippet
+snippet SceneSetGroupHidden
+Scene.SetGroupHidden(${1:groupname})
+endsnippet
+snippet SceneSetPaused
+Scene.SetPaused(${1:paused})
+endsnippet
+
+snippet ItemDropTrigger
+ItemDrop.Trigger(${1:obj})
+endsnippet
+snippet ItemDropNumItems
+ItemDrop.NumItems(${1:obj})
+endsnippet
+snippet ItemDropSetItemIdentifier
+ItemDrop.SetItemIdentifier(${1:obj}, ${2:itemnum}, ${3:identifier})
+endsnippet
+snippet ItemDropItemIdentifier
+ItemDrop.ItemIdentifier(${1:obj}, ${2:itemnum})
+endsnippet
+snippet ItemDropAllItemsCollected
+ItemDrop.AllItemsCollected(${1:obj})
+endsnippet
+
+snippet KeyFrameAnimationSetRunning
+KeyFrameAnimation.SetRunning(${1:obj}, ${2:animation_identifier}, ${3:running})
+endsnippet
+snippet KeyFrameAnimationSetCurrentTime
+KeyFrameAnimation.SetCurrentTime(${1:obj}, ${2:animation_identifier}, ${3:time})
+endsnippet
+snippet KeyFrameAnimationTimeToCompletion
+KeyFrameAnimation.TimeToCompletion(${1:obj}, ${2:animation_identifier})
+endsnippet
+snippet KeyFrameAnimationTimeToFrame
+KeyFrameAnimation.TimeToFrame(${1:obj}, ${2:animation_identifier}, ${3:framenum})
+endsnippet
+
+snippet LightSetOverlayIntensity
+Light.SetOverlayIntensity(${1:obj}, ${2:intensity})
+endsnippet
+snippet LightOverlayIntensity
+Light.OverlayIntensity(${1:obj})
+endsnippet
+
+snippet ModelTransformControllerSetRotationSpeed
+ModelTransformController.SetRotationSpeed(${1:obj}, ${2:speed})
+endsnippet
+snippet ModelTransformControllerSetRotationAngle
+ModelTransformController.SetRotationAngle(${1:obj}, ${2:angle})
+endsnippet
+
+snippet MusicPlayerPlayMusic
+MusicPlayer.PlayMusic()
+endsnippet
+snippet MusicPlayerFadeIn
+MusicPlayer.FadeIn(${1:time})
+endsnippet
+snippet MusicPlayerFadeOut
+MusicPlayer.FadeOut(${1:time})
+endsnippet
+
+snippet ObjectLinkControllerLinkToBone
+ObjectLinkController.LinkToBone(${1:child_obj}, ${2:parent_obj}, ${3:bonename})
+endsnippet
+
+snippet ParticleEmitterSetOriginOffset
+ParticleEmitter.SetOriginOffset(${1:obj}, ${2:emitter_identifier}, ${3:offset})
+endsnippet
+snippet ParticleEmitterSetParameterAtIndex
+ParticleEmitter.SetParameterAtIndex(${1:obj}, ${2:emitter_identifier}, ${3:parameter}, ${4:value})
+endsnippet
+
+snippet PropertiesGetProperty
+Properties.GetProperty(${1:obj}, ${2:propertyname})
+endsnippet
+snippet PropertiesSetProperty
+Properties.SetProperty(${1:obj}, ${2:propertyname}, ${3:value})
+endsnippet
+
+snippet PhysicsObjectSetEnabled
+PhysicsObject.SetEnabled(${1:obj}, ${2:enabled})
+endsnippet
+snippet PhysicsObjectIsEnabled
+PhysicsObject.IsEnabled(${1:obj})
+endsnippet
+snippet PhysicsObjectSetGravityDirection
+PhysicsObject.SetGravityDirection(${1:obj}, ${2:direction})
+endsnippet
+snippet PhysicsObjectSetGravityMagnitude
+PhysicsObject.SetGravityMagnitude(${1:obj}, ${2:magnitude})
+endsnippet
+snippet PhysicsObjectSetDecelerationForce
+PhysicsObject.SetDecelerationForce(${1:obj}, ${2:force})
+endsnippet
+snippet PhysicsObjectOriginalPosition
+PhysicsObject.OriginalPosition(${1:obj})
+endsnippet
+
+snippet SoundLibraryPlayEffect
+SoundLibrary.PlayEffect(${1:effectname})
+endsnippet
+
+snippet TransformControllerSetOrigin
+TransformController.SetOrigin(${1:obj}, ${2:origin})
+endsnippet
+snippet TransformControllerTranslateTo
+TransformController.TranslateTo(${1:obj}, ${2:translation})
+endsnippet
+snippet TransformControllerTranslateBy
+TransformController.TranslateBy(${1:obj}, ${2:translation})
+endsnippet
+snippet TransformControllerRotateBy
+TransformController.RotateBy(${1:obj}, ${2:rotation})
+endsnippet
+snippet TransformControllerScaleTo
+TransformController.ScaleTo(${1:obj}, ${2:scale}, ${3:time})
+endsnippet
+snippet TransformControllerScaleBy
+TransformController.ScaleBy(${1:obj}, ${2:scale}, ${3:time})
+endsnippet
+
+snippet TextBubbleShowText
+TextBubble.ShowText(${1:bubble_obj}, ${2:text}, ${3:max_width})
+endsnippet
+snippet TextBubbleSetTouchHandlingEnabled
+TextBubble.SetTouchHandlingEnabled(${1:obj}, ${2:enabled})
+endsnippet
+snippet TextBubbleIsTextFinished
+TextBubble.IsTextFinished(${1:obj})
+endsnippet
+
+snippet SkillBeginCasting
+Skill.BeginCasting(${1:obj}, ${2:casted_obj_identifier}, ${3:position})
+endsnippet
+snippet SkillFinishCasting
+Skill.FinishCasting(${1:obj})
+endsnippet
+snippet SkillCancelCasting
+Skill.CancelCasting(${1:obj})
+endsnippet
+snippet SkillOrigin
+Skill.Origin(${1:obj})
+endsnippet
+
+snippet DoorControllerOpen
+DoorController.Open(${1:obj})
+endsnippet
+snippet DoorControllerClose
+DoorController.Close(${1:obj})
+endsnippet
+
+snippet MathRandomInt
+Math.RandomInt(${1:min}, ${2:max})
+endsnippet
+snippet MathRandomFloat
+Math.RandomFloat(${1:min}, ${2:max})
+endsnippet
+snippet MathAbs
+Math.Abs(${1:x})
+endsnippet
+
+snippet CharControllerSetWeaponsHidden
+CharController.SetWeaponsHidden(${1:char}, ${2:hidden})
+endsnippet
+snippet CharControllerPickupObject
+CharController.PickupObject(${1:char}, ${2:obj}, ${3:x})
+endsnippet
+snippet CharControllerDropObject
+CharController.DropObject(${1:char}, ${2:x})
+endsnippet
+snippet CharControllerCarriedObject
+CharController.CarriedObject(${1:char})
+endsnippet
+
+snippet RectangleNew
+Rectangle.New(${1:x}, ${2:y}, ${3:width}, ${4:height})
+endsnippet
+
+snippet Vector3.New
+Vector3.New(${1:x}, ${2:y}, ${3:z})
+endsnippet
+
+snippet PortalActivate
+Portal.Activate(${1:obj})
+endsnippet
+snippet PortalDeactivate
+Portal.Deactivate(${1:obj})
+endsnippet
+
+snippet CreateShopItem
+CreateShopItem(${1:obj}, ${2:itemname}, ${3:itemprice}, ${4:item_identifier})
+endsnippet
+snippet DestroyShopItem
+DestroyShopItem(${1:obj})
+endsnippet
+snippet ShowShopItemInfo
+ShowShopItemInfo(${1:obj})
+endsnippet
+snippet HideShopItemInfo
+HideShopItemInfo(${1:obj})
+endsnippet
+snippet EntityActionWait
+EntityActionWait(${1:obj}, ${2:time})
+endsnippet
+snippet ShowTextBubble
+ShowTextBubble(${1:identifier}, ${2:position}, ${3:text}, ${4:max_width})
+endsnippet
+snippet ShowTextBubbles
+ShowTextBubbles(${1:identifier}, ${2:position}, ${3:handle_touches}, ${4:text_array}, ${5:max_width})
+endsnippet
+snippet ShowQuestBubbles
+ShowQuestBubbles(${1:quest_name}, ${2:identifier}, ${3:position}, ${4:handle_touches}, ${5:text_array}, ${6:max_width})
+endsnippet
+
+snippet SceneObjectaddComponent
+SceneObject.addComponent(${1:component_class})
+endsnippet
+snippet SceneObjectclone
+SceneObject.clone()
+endsnippet
+snippet SceneObjectdestroy
+SceneObject.destroy()
+endsnippet
+snippet SceneObjectidentifier
+SceneObject.identifier()
+endsnippet
+snippet SceneObjectposition
+SceneObject.position()
+endsnippet
+snippet SceneObjectsetHidden
+SceneObject.setHidden(${1:hidden})
+endsnippet
+snippet SceneObjectsetPosition
+SceneObject.setPosition(${1:position})
+endsnippet
+snippet SceneObjectsetVelocity
+SceneObject.setVelocity(${1:velocity})
+endsnippet
